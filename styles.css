@@ -1,4 +1,6 @@
 body {
+    background: #2A7B9B;
+    background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
     font-family: 'Arial', sans-serif;
     background-color: #f0f2f5;
     margin: 0;
@@ -23,7 +25,7 @@ body {
 .card__title {
     font-size: 28px;
     font-weight: bold;
-    color: #2c3e50;
+    color: #6e3ebd;
     margin-bottom: 16px;
 }
 
@@ -56,7 +58,7 @@ body {
 
 label {
     font-size: 16px;
-    color: #333;
+    color: #337;
     cursor: pointer;
     display: flex;
     justify-content: space-between;
